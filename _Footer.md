@@ -1,0 +1,5 @@
+* Facebook : [Afdul](https://www.facebook.com/afdul12)
+* Instagram : [Instagram Afdul](https://www.instagram.com/afdulanwaradani)
+* Twitter : [Afdul Twitter](https://www.twitter.com/afdulanwaradani)
+* Webiste : [DANI31](https://www.dani31.eu.org/)
+* GithubPages : [Afdul Blog | GithubPages](https://www.afdulanwaradani.github.io/)
